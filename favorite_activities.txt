@@ -1,0 +1,20 @@
+Activity: Go to a concert with local artists with some friends
+Type: Social
+Participants: 3
+----------------------------------------
+Activity: Go stargazing
+Type: Relaxation
+Participants: 1
+----------------------------------------
+Activity: Color
+Type: Relaxation
+Participants: 1
+----------------------------------------
+Activity: Have a paper airplane contest with some friends
+Type: Social
+Participants: 4
+----------------------------------------
+Activity: Do a jigsaw puzzle
+Type: Recreational
+Participants: 1
+----------------------------------------
